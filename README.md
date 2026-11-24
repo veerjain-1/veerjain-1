@@ -31,14 +31,14 @@ I actively contribute upstream to foundational machine learning frameworks, dist
 
 | Project | PR / Review | Technical Contribution | Domain / Subsystem |
 |:---|:---:|:---|:---|
-| **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** | [#125400](https://github.com/tensorflow/tensorflow/pull/125400) | Strengthened BlockLSTM `seq_len_max` bounds-validation tests and error handling | Deep Learning C++ Kernel Safety |
-| **[microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)** | [#14284](https://github.com/microsoft/semantic-kernel/pull/14284) | Fixed Vertex AI `:embedContent` routing while preserving the legacy embedding path | LLM Embedding Infrastructure |
 | **[cadence-workflow/cadence](https://github.com/cadence-workflow/cadence)** | [#8525](https://github.com/cadence-workflow/cadence/pull/8525) | Replaced fixed sleeps with domain-registration polling in integration tests | Distributed Orchestration CI Engine |
+| **[huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub)** | [Review #5358](https://github.com/huggingface/huggingface_hub/pull/5358#pullrequestreview-5962862507) | Reviewed nested paper-metadata fix and helped resolve empty-value and regression-test issues | ML Research Discovery / Python SDK Review |
+| **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** | [#125400](https://github.com/tensorflow/tensorflow/pull/125400) | Strengthened BlockLSTM `seq_len_max` bounds-validation tests and error handling | Deep Learning C++ Kernel Safety |
+| **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)** | [#3146](https://github.com/kirodotdev/KiroCrew/pull/3146) | Bounded interpreter probe with POSIX watchdog to prevent hangs on macOS | CLI Tooling & Process Safety |
+| **[microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel)** | [#14284](https://github.com/microsoft/semantic-kernel/pull/14284) | Fixed Vertex AI `:embedContent` routing while preserving the legacy embedding path | LLM Embedding Infrastructure |
 | **[run-llama/llama_index](https://github.com/run-llama/llama_index)** | [#23127](https://github.com/run-llama/llama_index/pull/23127) | Parallelized recursive retrieval using concurrent `run_jobs` while preserving exact rank order | Query Retrieval Latency Optimization |
 | **[microsoft/vscode-containers](https://github.com/microsoft/vscode-containers)** | [#598](https://github.com/microsoft/vscode-containers/pull/598) | Added Docker Compose `pull` support across palettes, context menus, and tree views | Cloud Developer Environments |
-| **[kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew)** | [#3146](https://github.com/kirodotdev/KiroCrew/pull/3146) | Bounded interpreter probe with POSIX watchdog to prevent hangs on macOS | CLI Tooling & Process Safety |
 | **[uber-go/zap](https://github.com/uber-go/zap)** | [Review #1606](https://github.com/uber-go/zap/pull/1606#pullrequestreview-5909120278) | Independently tested empty-group logging fix: failing-before regression, race tests, and six JSON comparisons against Go’s standard logger | Structured Logging / Go `slog` |
-| **[huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub)** | [Review #5358](https://github.com/huggingface/huggingface_hub/pull/5358#pullrequestreview-5962862507) | Reviewed nested paper-metadata fix and helped resolve empty-value and regression-test issues | ML Research Discovery / Python SDK Review |
 
 ---
 
