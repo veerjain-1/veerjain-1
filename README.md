@@ -39,6 +39,7 @@ I actively contribute upstream to foundational machine learning frameworks, dist
 | **[run-llama/llama_index](https://github.com/run-llama/llama_index)** | [#23127](https://github.com/run-llama/llama_index/pull/23127) | Parallelized recursive retrieval using concurrent `run_jobs` while preserving exact rank order | Query Retrieval Latency Optimization |
 | **[microsoft/vscode-containers](https://github.com/microsoft/vscode-containers)** | [#598](https://github.com/microsoft/vscode-containers/pull/598) | Added Docker Compose `pull` support across palettes, context menus, and tree views | Cloud Developer Environments |
 | **[uber-go/zap](https://github.com/uber-go/zap)** | [Review #1606](https://github.com/uber-go/zap/pull/1606#pullrequestreview-5909120278) | Independently tested empty-group logging fix: failing-before regression, race tests, and six JSON comparisons against Go’s standard logger | Structured Logging / Go `slog` |
+| **[Docker CLI](https://github.com/docker/cli)** | [Review #7576](https://github.com/docker/cli/pull/7576#pullrequestreview-6207409694) | Reviewed context-description clearing; reproduced old-guard failures and tested combined endpoint updates | Container CLI / Context Management |
 
 ---
 
