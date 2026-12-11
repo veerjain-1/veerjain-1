@@ -41,6 +41,7 @@ I actively contribute upstream to foundational machine learning frameworks, dist
 | **[uber-go/zap](https://github.com/uber-go/zap)** | [Review #1606](https://github.com/uber-go/zap/pull/1606#pullrequestreview-5909120278) | Independently tested empty-group logging fix: failing-before regression, race tests, and six JSON comparisons against Go’s standard logger | Structured Logging / Go `slog` |
 | **[Docker CLI](https://github.com/docker/cli)** | [Review #7576](https://github.com/docker/cli/pull/7576#pullrequestreview-6207409694) | Reviewed context-description clearing; reproduced old-guard failures and tested combined endpoint updates | Container CLI / Context Management |
 | **[HTTPX](https://github.com/encode/httpx)** | [Review #3901](https://github.com/encode/httpx/pull/3901#pullrequestreview-6226894551) | Reviewed duplicate-name cookie membership fix; verified failing-before regression, 832 model tests, and domain/path edge cases | Python HTTP Client / Cookie Handling |
+| **[LangGraph4j](https://github.com/langgraph4j/langgraph4j)** | [#539](https://github.com/langgraph4j/langgraph4j/pull/539) | Authored a credential-free CI/CD how-to with bounded retries, checkpointed deployment gating, and deterministic tests | Java AI Workflow Orchestration |
 
 ---
 
