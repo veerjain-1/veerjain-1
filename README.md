@@ -42,6 +42,7 @@ I actively contribute upstream to foundational machine learning frameworks, dist
 | **[Docker CLI](https://github.com/docker/cli)** | [Review #7576](https://github.com/docker/cli/pull/7576#pullrequestreview-6207409694) | Reviewed context-description clearing; reproduced old-guard failures and tested combined endpoint updates | Container CLI / Context Management |
 | **[HTTPX](https://github.com/encode/httpx)** | [Review #3901](https://github.com/encode/httpx/pull/3901#pullrequestreview-6226894551) | Reviewed duplicate-name cookie membership fix; verified failing-before regression, 832 model tests, and domain/path edge cases | Python HTTP Client / Cookie Handling |
 | **[LangGraph4j](https://github.com/langgraph4j/langgraph4j)** | [#539](https://github.com/langgraph4j/langgraph4j/pull/539) | Authored a credential-free CI/CD how-to with bounded retries, checkpointed deployment gating, and deterministic tests | Java AI Workflow Orchestration |
+| **[Prometheus Python Client](https://github.com/prometheus/client_python)** | [Review #1260](https://github.com/prometheus/client_python/pull/1260#pullrequestreview-6321476780) | Reviewed exponent timestamp parsing; verified failing-before regressions, 493 tests and precision/error edge cases | Monitoring Infrastructure / OpenMetrics |
 
 ---
 
